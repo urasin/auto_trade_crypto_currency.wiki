@@ -1,7 +1,7 @@
 ## Installation
 
 ### Requirements
-  - Ubunt14.04
+  - Ubunt16.04
   - python 3.6 more
   - influxdb
 
