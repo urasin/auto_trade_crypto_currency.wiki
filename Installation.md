@@ -1,4 +1,4 @@
-## Instalation
+## Installation
 
 ### Requirements
   - Ubunt14.04
