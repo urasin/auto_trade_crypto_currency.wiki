@@ -8,6 +8,8 @@
 ### Run
 - influxdbを起動します
 - 環境変数を設定します。
+  - [settings](https://github.com/urasin/auto_trade_crypto_currency/blob/master/settings/__init__.py)
+  - [bitflyer_api_key](https://github.com/urasin/auto_trade_crypto_currency/blob/master/lib/bitflyer_order.py#L9)
 
 ```
 pip install -f requirements.txt
