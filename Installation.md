@@ -12,7 +12,7 @@
   - [bitflyer_api_key](https://github.com/urasin/auto_trade_crypto_currency/blob/master/lib/bitflyer_order.py#L9)
 
 ```
-pip install -f requirements.txt
+pip install -r requirements.txt
 ./restart.sh # リスタートですが起動します。
 ```
 
