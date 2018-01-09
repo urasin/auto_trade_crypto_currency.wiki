@@ -16,6 +16,7 @@ pip install -f requirements.txt
 ./restart.sh # リスタートですが起動します。
 ```
 
+### Scripts
 - ./save_trade_data.sh  => bitflyerのデータをinfluxdbにためる部分
 - ./execute_order.sh => 自動取り引きを実行する部分
 - ./restart.sh => save_trade_data.shとexecute_order.shが同時に動きます。
